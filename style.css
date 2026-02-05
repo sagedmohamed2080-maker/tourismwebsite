@@ -1,0 +1,85 @@
+body
+{
+    background-color: rgb(123, 120, 160);
+    text-align: center;
+    font-size:30px;
+    color:rgb(110, 65, 9);
+    font-family:'Courier New', Courier, monospace;
+    font-weight: bold;
+    margin:0px;
+}
+p
+{
+    border:6px solid red;
+    border-radius:20px;
+    padding:20px;
+    margin:20px;
+    background-color: rgb(117, 125, 133);
+    text-align: justify;
+}
+h1{
+    color:red;
+    font-style: italic;
+}
+table
+{
+    margin-left: auto;
+    margin-right: auto;
+}
+img
+{
+    width:400px;
+    height:400px;
+}
+.img1
+{
+    width:1000px;
+    height:300px;
+}
+.p1
+{
+    background-color: bisque;
+}
+td img:hover
+{
+width:500px;
+height:500px;
+}
+td h1
+{
+    text-align: center;
+}
+header,footer{
+background-color: aliceblue;
+padding: 20px;
+
+}
+nav a{
+    margin:0 15px;
+    color:brown;
+    text-decoration: none;
+}
+nav a:hover{
+text-decoration: underline;
+}
+#welcome
+{
+    position:fixed;
+    background-color: aqua;
+    width:300px;
+   
+}
+#btn1
+{
+    width:150px;
+    background-color: rgb(204, 216, 216);
+    font-size: 30px;
+}
+label
+{
+    display: block;
+}
+input,textarea,button{
+    width:50%;
+    font-size: 20px;
+}

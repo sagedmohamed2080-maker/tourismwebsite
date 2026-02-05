@@ -1,0 +1,68 @@
+<html>
+    <head>
+        <title>السياحة في مصر</title>
+        <link rel="stylesheet" href="style.css">
+         <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+    </head>
+    <body dir="rtl">
+        <div id="welcome">
+            <h2>اهلا بكم في موقعنا</h2>
+            <button id="btn1" onclick="document.getElementById('welcome').style.display='none'">اغلاق</button>
+        </div>
+        <header>
+            <h3>اهلا بكم في موقع السياحة في مصر</h3>
+            <h3>اكتشف معنا اجمل المعالم السياحية في مصر</h3>
+            <nav>
+                <a href="index.html">الرئيسية</a>
+                <a href="egypt.html">عن مصر</a>
+                 <a href="places.html">المعالم السياحية  </a>
+            </nav>
+        </header>
+        <img class="img1" id="slide" src="">
+        <script src="script.js"></script>
+       
+        <h1>السياحة في مصر</h1>
+        <img class="img1"src="https://www.presidency.eg/media/93693/%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%B9%D8%B1%D8%A8%D9%8A-jpg.jpg">
+        <hr>
+        <p class="p1">
+            تعدّ السِّياحة في مِصر أحد أهم مصادر الدخل القومي لما توفره من عائدات دولارية سنوية، وعوائد العملة الأجنبية التي مكنتها من المشاركة بشكل كبير بالناتج الإجمالي المحلي، ومكافحة البطالة عن طريق توظيف شريحة واسعة من القوى العاملة في مصر. وتعد مصر من أبرز الدول السياحية في العالم بما تستحوذ عليه من أعداد السائحين الوافدين في العالم، وتميزها بوفرة المزارات السياحية على اختلاف أنواعها، وانتشار المعابد والمتاحف والآثار والمباني التاريخية والفنية والحدائق الشاسعة على أرضها، وامتلاكها لبنية تحتية قوية تقوم على خدمة قطاع السياحة بما في ذلك الغرف الفندقية والقرى والمنتجعات السياحية وشركات السياحة ومكاتب الطيران. وتعد مناطق الأقصر، وأسوان، والقاهرة، والإسكندرية، والساحل الشمالي، والبحر الأحمر، وجنوب سيناء من أكثر المناطق جذباً للسياح بشكل عام. ويعود تاريخ السياحة في مصر إلى المصريين القدماء، واستمرت كوجهة ومقصد سياحي مرغوب على مدار القرون الماضية وخلال التاريخ المعاصر. واختارت منظمة اليونسكو ست مواقع تراثية ثقافية مصرية متنوعة ما بين مصرية قديمة وقبطية وإسلامية بالإضافة إلى موقع للتراث الطبيعي وذلك ضمن قائمة مواقع التراث العالمي.
+        </p>
+        <hr>
+        <h1 id="history">تاريخ السياحة</h1>
+        <img src="https://goexholidays.com/uploads/0000/1/2023/11/23/egypt.jpg">
+        <hr>
+        <p>
+            تطورت ظاهرة السياحة في مصر خلال العصور القديمة، ومارس المصريين القدماء العديد من الأنشطة الترفيهية، وتعلقوا بالسياحة الرياضية بأشكالها المختلفة، واهتم المثقفون ورجال الدين بالسياحة الثقافية، وانتشرت السياحة النيلية في أرجاء الدولة، ووفد إلى مصر أعداد كبيرة من الأقاليم الأجنبية بهدف السياحة العلاجية، كما نشطت حركة السفر والترحال بين أقاليم مصر المختلفة، وسجلت الألواح الأثرية علاقات دولية بين مصر من ناحية وسوريا القديمة من ناحية أخرى تبادلوا خلالها الزيارات التي كان لها كل صفات السياحة بمدلولها الحديث
+        </p>
+<h1 id="places">اهم المعالم السياحية</h1>
+<br>
+<table>
+    <tr>
+        <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo5wPxe0fnEQ32Edz9M8-WCDZHEJeVzV7hgw&s"><h1>معبد الكرنك</h1></td>
+        <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStezbVDs1PS6lhP14BzZ_17TaJyFaPDHYjnA&s"><h1>الاهرامات</h1></td>
+    </tr>
+     <tr>
+        <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStezbVDs1PS6lhP14BzZ_17TaJyFaPDHYjnA&s"><h1>ابو الهول  </h1></td>
+        <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1l31HJb7mE6IhL31kOe7haOXozNMWPG3BRQ&s"><h1>برج القاهرة</h1></td>
+    </tr>
+</table>
+<form id="contactform">
+<label>الاسم</label>
+<input type="text" id="name" placeholder="ادخل اسمك" required>
+<label>البريد الالكتروني</label>
+<input type="email" id="email" placeholder="ادخل البريد الالكتروني" required>
+<label>رقم التليفون </label>
+<input type="phone" id="phone" placeholder="ادخل  رقم التليفون" required>
+<label> ناريخ الميلاد </label>
+<input type="date" id="date" placeholder="ادخل تاريخ الميلاد" required>
+<textarea id="message"placeholder="ادخل رسالة التواصل"rows="4"cols="30"></textarea>
+<button type="submit">ارسال</button>
+</form>
+<script src="firebase.js"></script>
+<footer>
+<h3>جميع الحقوق محفوظة&copy;</h3>
+<h3>تواصل معنا علي info@gmail.com</h3>
+</footer>
+    </body>
+</html>
